@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>49 Parathas - Fresh Hot Parathas Delivered</title>
+    <meta name="description" content="Order fresh, hot parathas from our cloud kitchen. Authentic Indian flavors delivered to your door. Explore our menu now!">
+    <meta name="keywords" content="parathas, cloud kitchen, Indian food, delivery, vegetarian, combos">
+    <link rel="canonical" href="https://mohanknmec-spec.github.io/49-parathas/">
+    <meta property="og:title" content="49 Parathas - Fresh Hot Parathas Delivered">
+    <meta property="og:description" content="Authentic Indian parathas from our cloud kitchen. Order online!">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=49+Parathas">
+    <meta property="og:url" content="https://mohanknmec-spec.github.io/49-parathas/">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">49 Parathas</div>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="hamburger" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hot & Fresh Parathas Delivered to Your Door</h1>
+            <p>Authentic Indian flavors from our cloud kitchen. Order now!</p>
+            <a href="#menu" class="cta">Explore Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div id="menu-categories"></div>
+    </section>
+
+    <div class="cart-bar" id="cart-bar">
+        <span>Your cart: <span id="mobile-cart-count">0</span> items</span>
+        <a href="#" id="mobile-view-cart" class="view-cart">View Cart - ₹<span id="mobile-cart-total">0</span></a>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: ₹<span id="cart-total">0</span></strong>
+            </div>
+            <button id="checkout-btn" class="btn" disabled>Checkout</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <textarea name="address" placeholder="Delivery Address" required></textarea>
+                <select name="payment" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="UPI">UPI</option>
+                    <option value="COD">Cash on Delivery</option>
+                </select>
+                <button type="submit" class="btn">Proceed to Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="summary-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Order Summary</h2>
+            <div id="summary-items"></div>
+            <div class="summary-total">
+                <strong>Total: ₹<span id="summary-total">0</span></strong>
+            </div>
+            <button id="confirm-btn" class="btn">Confirm & Send</button>
+        </div>
+    </div>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Payment</h2>
+            <p>UPI ID: 7248700377@ybl</p>
+            <p>Order ID: <span id="order-id"></span></p>
+            <p>Amount: ₹<span id="pay-amount"></span></p>
+            <div id="upi-section"></div>
+            <p><strong>Disclaimer:</strong> After payment, send screenshot to WhatsApp for confirmation. If the app doesn't open, scan the QR code.</p>
+            <button id="whatsapp-btn" class="btn">Send to WhatsApp</button>
+        </div>
+    </div>
+
+    <div id="confirmation" class="confirmation hidden">
+        <h2>Order Confirmed!</h2>
+        <p>Order ID: <span id="conf-order-id"></span></p>
+        <p>Estimated Delivery: <span id="delivery-time"></span></p>
+        <div class="status">
+            <div class="status-item active">Order Received</div>
+            <div class="status-item">Preparing</div>
+            <div class="status-item">Ready</div>
+            <div class="status-item">Delivered</div>
+        </div>
+        <div class="timer">Time Left: <span id="timer">30:00</span></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 49 Parathas. All rights reserved.</p>
+        <a href="admin.html" class="admin-link">Admin</a>
+    </footer>
+
+    <div class="floating">
+        <a href="tel:+917248700377" class="call-btn" aria-label="Call us">Call</a>
+        <a href="#" id="whatsapp-float" class="whatsapp-btn" aria-label="Chat on WhatsApp">Chat</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
